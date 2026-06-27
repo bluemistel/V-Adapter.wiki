@@ -41,7 +41,7 @@ Windows の OCR 言語機能（日本語）を追加してください（設定 
 
 <img width="503" height="272" alt="image" src="https://github.com/user-attachments/assets/65ab0837-108d-48b5-93ef-f22c63fe3a6f" />
 
-4. `クリック`の命令を編集し、「座標を取得」をクリック
+4. `クリック`の命令を編集し、基準位置を「中央」に変更してから「座標を取得」をクリック
 
 5. 1.で止めているA.I.VOICE2の「書き出しを実行」をクリックして座標を取得する
 
