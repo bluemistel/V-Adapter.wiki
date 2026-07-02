@@ -12,6 +12,7 @@
 ## B. PSDToolKit 環境設定 ＞ 発動条件（最重要）
 「*.wav ファイルドロップ拡張」→「発動条件」で
 **☑「同じ名前の *.wav と *.txt を一緒にドロップした時」** を有効にします。
+<img width="1112" height="658" alt="2026-06-25_16h22_14" src="https://github.com/user-attachments/assets/698697a5-520c-4abc-8d91-daa8ad324786" />
 
 - V-Adapter は wav と txt を一緒に投げるため、この条件で口パク準備・字幕準備等が生成されます。
 - 「Shift を押しながら…」「*.exo をドロップ…」は本アプリの投入方式では発動しません。
@@ -20,6 +21,7 @@
 
 ## C. V-Adapter 連携設定
 メイン画面の「連携設定」を開き、**連携環境**を選択します（設定は環境ごとに独立）。
+<img width="666" height="713" alt="2026-06-25_17h28_45" src="https://github.com/user-attachments/assets/530085c4-20bc-4de3-8d53-b59ccbe6dec4" />
 
 - **連携環境**: マクロ動作ベース（YMM4 等）／ AviUtl + PSDToolKit ／ AviUtl2 + PSDToolKit2 ／ 外部アダプタ（コマンド）
 - **状態更新**: 「接続OK」「プロジェクト読込済み」を確認（未検出＝編集ソフト/プラグイン未起動、未読込＝プロジェクトを開く）
