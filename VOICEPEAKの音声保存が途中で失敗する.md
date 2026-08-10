@@ -26,3 +26,4 @@ VOICEPEAKのマクロ動作には文字認識機能(OCR)を用いており、お
 開いたダイアログから「音声の保存（OCR不使用）.vamacro」を選んでインポートします。
 
 ダブルクリックからお好きなショートカットキーなどを設定可能です。
+<img width="431" height="207" alt="image" src="https://github.com/user-attachments/assets/a46c319b-f3f6-41cd-9aac-421433ea2d8b" />
