@@ -9,6 +9,8 @@ V-Adapterの音声保存には「Ctrl+Shift+M」をデフォルトで使用し�
 https://www.ah-soft.com/voice/manual/06_setting.html
 
 ## ②ファイルダイアログを別のアプリで隠している
+
+## ③ダイアログ内の文字を文字認識機能で読み取れない
 VOICEPEAKのマクロ動作には文字認識機能(OCR)を用いており、お使いの表示状態(フォントの変更等も含める)で正しく認識されないことがあり得ます。
 <img width="742" height="399" alt="image" src="https://github.com/user-attachments/assets/badfa2bd-2de3-4c3e-bed9-297af244d235" />
 
