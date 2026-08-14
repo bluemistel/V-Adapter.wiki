@@ -7,7 +7,11 @@
 ## A. 事前準備（編集ソフト側）
 - AviUtl + 拡張編集 + ごちゃまぜドロップス + PSDToolKit を導入・起動
 - AviUtl2 の場合は AviUtl2 + GCMZDrops2 + PSDToolKit2
+
+※PSDToolKIT、PSDToolKIT2 を入れると ごちゃまぜドロップス または GCMZDrops2 は自動でインストールされます。
+
 - 編集ソフトで**プロジェクトを開く**（解像度設定。未読込だと投入できません）
+
 
 ## B. PSDToolKit 環境設定 ＞ 発動条件（最重要）
 「*.wav ファイルドロップ拡張」→「発動条件」で
