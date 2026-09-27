@@ -20,7 +20,7 @@
 * [[VOICEVOX推奨設定]]
 * [[CeVIO AI推奨設定]]
 * [[VOICEPEAK推奨設定]]
-* [[VoiSona Talk推奨設定]]
+* [[VoiSona Talk推奨設定(1.3.9.1以降)]]
 * [[COEIROINKv2推奨設定]]
 * [[VOICEROID2推奨設定]]
 
